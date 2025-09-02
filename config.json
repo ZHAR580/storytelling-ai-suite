@@ -1,0 +1,4 @@
+{
+  "models": ["runwayml/stable-diffusion-v1-5", "SG161222/Realistic_Vision_V5.1", "dreamshaper/dreamshaper"],
+  "styles": ["cinematic", "dark", "vintage", "anime", "hyperrealistic"]
+}

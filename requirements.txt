@@ -1,0 +1,10 @@
+diffusers
+transformers
+accelerate
+safetensors
+xformers
+torch
+torchvision
+torchaudio
+moviepy
+realesrgan
